@@ -1,4 +1,5 @@
-rockylinux/rockylinux:9
+--platform linux/arm64  labring/kubernetes:v1.32.10
+#rockylinux/rockylinux:9
 #centos:centos8
 #centos:centos7.9.2009
 #labring/kubernetes:v1.32.10
